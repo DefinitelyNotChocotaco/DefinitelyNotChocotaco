@@ -7,6 +7,10 @@ Engineering leader and principal engineer in Los Angeles. I build the platforms 
 - **Polygon Labs** · Head of Solutions Engineering. Built and led a global team of managers and senior engineers supporting 350+ integration projects.
 - **Riot Games** · Engineering Manager and Senior Software Engineer. Platform tech lead for the Teamfight Tactics launch, then led two League of Legends platform teams.
 
+## Projects
+
+- [**Gambit**](https://definitelynotchocotaco.github.io/gambit/) ([source](https://github.com/DefinitelyNotChocotaco/gambit)). An idle RPG where you never control the hero, you program it with rule cards. Deterministic battle sim, replay heatmap, synthesized pixel art and audio. Play it in the browser.
+
 Most of my work lives in private company repositories.
 
 [LinkedIn](https://www.linkedin.com/in/sameerchauhan2)
